@@ -10,6 +10,9 @@ many other implementations popping up, with interpreters written in C, Pascal, J
 as new variants. This included HQ9++, HQ9+-, HQ9+~, HQ9F+, CHIQRSX9+, HQ9+B, and many more. All of these variants had
 something new to offer, one variant even makes it Turing-complete. You can find resources on HQ9+ and its variants below:
 
-https://esolangs.org/wiki/HQ9%2B
+https://esolangs.org/wiki/HQ9%2B - 
 http://cliffle.com/esoterica/hq9plus/
+
+## Changelog
+[View the changelog here](https://github.com/DontEatThemCookies/HQ9/wiki/HQ9--Implementations---CHANGELOG)
 
