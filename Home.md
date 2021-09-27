@@ -23,5 +23,5 @@ This is my first functional HQ9+ implementation. Its efficiency could be questio
 
 
 ## Changelog
-[View the changelog here](https://github.com/DontEatThemCookies/HQ9/wiki/HQ9--Implementations---CHANGELOG)
+[View the changelog here](https://github.com/DontEatThemCookies/HQ9/wiki/HQ9--Implementations-Changelog)
 
