@@ -19,7 +19,7 @@ As mentioned, it quickly gained implementations from people in the Esolang scene
 
 ### PythonHQ9+
 
-This is my first functional HQ9+ implementation. Its efficiency could be questionable, but it gets the job done. No dependencies (so you're free from having to run pip install) and only a handful of imports. It's compliant with Biffle's HQ9+ specification, and there's two versions; a shell to execute user input, and an interpreter to execute file input. Python 3.x is needed for it to run, but I don't recommend going below Python 3.6. [PythonHQ9+](https://github.com/DontEatThemCookies/HQ9/tree/main/PythonHQ9%2B) - [PythonHQ9+ Readme](https://github.com/DontEatThemCookies/HQ9/blob/main/PythonHQ9%2B/pyhq9-readme.md)
+This is my first functional HQ9+ implementation. Its efficiency could be questionable, but it gets the job done. No dependencies (so you're free from having to run pip install) and only a handful of imports. It's compliant with Biffle's HQ9+ specification, and there's two versions; a shell to execute user input, and an interpreter to execute file input. Python 3.x is needed for it to run, but I don't recommend going below Python 3.6. [PythonHQ9+](https://github.com/DontEatThemCookies/HQ9/tree/main/PythonHQ9%2B) | [PythonHQ9+ Readme](https://github.com/DontEatThemCookies/HQ9/blob/main/PythonHQ9%2B/pyhq9-readme.md)
 
 
 ## Changelog
