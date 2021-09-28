@@ -11,3 +11,7 @@ Version 1.1's release is nearing, and here are some of the highlights:
 * 100% HQ9+ specification compliance (Yes, the P+ on the interpreter will be replaced with a +)
 
 The release will probably come in the next two days. As always, stay tuned!
+
+## Announcement on PyHQ9+ and PyHQ9++ v1.1
+
+Version 1.1 is now **released.** RegEx is completely phased out from the interpreter, and the shell no longer relies on it as much. As for PythonHQ9++, things got a bit complicated. PythonHQ9++ is still dependent on RegEx, but I've made the commands "+" and "++" no longer dependent to it, however this meant a syntax change. I couldn't find a way to implement "++" as it was without interfering with the "+", so "++" is now "P". There might be a fix soon, but no guarantees. As always, stay tuned for new announcements.
