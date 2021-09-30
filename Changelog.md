@@ -22,7 +22,9 @@ This changelog records versions, their initial release, and major feature change
   * **IMPORTANT:** Syntax change for the interpreter: "P+" is now "+" due to the removal of RegEx. It is now fully HQ9+ spec-compliant.
   * Other minor changes
 * Version 1.1a - Initial release September 30, 2021 **(CURRENT)**
-  * Minor changes to the interpreter regarding the 99 Bottles of Beer function
+  * Changes to the 99 Bottles of Beer function
+    * Simplified in the shell
+    * Modified in the interpreter
   * HQ9+ Compiler (Beta)
     * Beta 1: Initial release, incomplete (had no 99 Beers function)
     * Beta 2: Added the 99 Beers function and some other changes
