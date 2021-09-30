@@ -16,6 +16,6 @@ The release will probably come in the next two days. As always, stay tuned!
 
 Version 1.1 is now **released.** RegEx is completely phased out from the interpreter, and the shell no longer relies on it as much. As for PythonHQ9++, things got a bit complicated. PythonHQ9++ is still dependent on RegEx, but I've made the commands "+" and "++" no longer dependent to it, however this meant a syntax change. I couldn't find a way to implement "++" as it was without interfering with the "+", so "++" is now "P". There might be a fix soon, but no guarantees. As always, stay tuned for new announcements.
 
-## Compiler
+## Compiler - Sept. 30, 2021
 
 The PyHQ9+ Compiler's first beta has been released. As of now, it is a proof of concept, and as such, you may expect less organized code. Furthermore, the 99 Bottles of Beer command has not yet been implemented. Work has begun on Beta 2 of the PyHQ9+ Compiler, and it will soon be fully documented and organized as with the shell and interpreter.
