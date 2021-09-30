@@ -19,3 +19,9 @@ Version 1.1 is now **released.** RegEx is completely phased out from the interpr
 ## Compiler - Sept. 30, 2021
 
 The PyHQ9+ Compiler's first beta has been released. As of now, it is a proof of concept, and as such, you may expect less organized code. Furthermore, the 99 Bottles of Beer command has not yet been implemented. Work has begun on Beta 2 of the PyHQ9+ Compiler, and it will soon be fully documented and organized as with the shell and interpreter.
+
+UPDATE: Beta 3 is now out. Has the 99 Bottles function now. Full release is nearing...
+
+# On RegEx - Sept. 30, 2021
+
+Removing RegEx from the shell (or rather, the REPL) has proven much more difficult as I thought it to be. Expect RegEx's complete deprecation in the next few updates. Until then, stay tuned.
