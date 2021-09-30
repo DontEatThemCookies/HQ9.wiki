@@ -22,6 +22,6 @@ The PyHQ9+ Compiler's first beta has been released. As of now, it is a proof of 
 
 UPDATE: Beta 3 is now out. Has the 99 Bottles function now. Full release is nearing...
 
-# On RegEx - Sept. 30, 2021
+## On RegEx - Sept. 30, 2021
 
 Removing RegEx from the shell (or rather, the REPL) has proven much more difficult as I thought it to be. Expect RegEx's complete deprecation in the next few updates. Until then, stay tuned.
