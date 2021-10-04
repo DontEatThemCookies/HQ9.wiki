@@ -25,3 +25,7 @@ UPDATE: Beta 3 is now out. Has the 99 Bottles function now. Full release is near
 ## On RegEx - Sept. 30, 2021
 
 Removing RegEx from the shell (or rather, the REPL) has proven much more difficult as I thought it to be. Expect RegEx's complete deprecation in the next few updates. Until then, stay tuned.
+
+## On the Compiler - October 5, 2021
+
+Beta 4 will be taking longer to roll out, as I still have a few things to fix on it. As always, stay tuned.
