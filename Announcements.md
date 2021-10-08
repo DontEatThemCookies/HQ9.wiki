@@ -29,3 +29,7 @@ Removing RegEx from the shell (or rather, the REPL) has proven much more difficu
 ## On the Compiler - October 5, 2021
 
 Beta 4 will be taking longer to roll out, as I still have a few things to fix on it. As always, stay tuned.
+
+## Yet again, addressing the compiler - October 8, 2021
+
+My academic upkeep has required me to put fixing the numerous compiler bugs on hold. If I get lucky, perhaps it will be rolled out in a week or two. Stay tuned my friends.
