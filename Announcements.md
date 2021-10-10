@@ -30,6 +30,6 @@ Removing RegEx from the shell (or rather, the REPL) has proven much more difficu
 
 Beta 4 will be taking longer to roll out, as I still have a few things to fix on it. As always, stay tuned.
 
-## Yet again, addressing the compiler - October 8, 2021
+## Compiler Release Candidate 1 - October 10, 2021
 
-My academic upkeep has required me to put fixing the numerous compiler bugs on hold. If I get lucky, perhaps it will be rolled out in a week or two. Stay tuned my friends.
+The compiler has been updated with a FILE INPUT MODE. This can be configurable through the optional cfg.ini file. Compiler will default to user input mode if there is no ini file/there was an error parsing the ini file.
