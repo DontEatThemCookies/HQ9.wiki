@@ -25,9 +25,11 @@ This changelog records versions, their initial release, and major feature change
   * Changes to the 99 Bottles of Beer function
     * Simplified in the shell
     * Modified in the interpreter
-  * HQ9+ Compiler (Beta)
+  * HQ9+ Compiler (Pre-Release)
     * Beta 1: Initial release, incomplete (had no 99 Beers function)
     * Beta 2: Added the 99 Beers function and some other changes
     * Beta 3: Added excepts to catch OSError when someone tries to input a filename with special chars
+    * Release Candidate 1: Added file input mode (configurable through cfg.ini)
+
 
 
