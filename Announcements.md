@@ -33,3 +33,9 @@ Beta 4 will be taking longer to roll out, as I still have a few things to fix on
 ## Compiler Release Candidate 1 - October 10, 2021
 
 The compiler has been updated with a FILE INPUT MODE. This can be configurable through the optional cfg.ini file. Compiler will default to user input mode if there is no ini file/there was an error parsing the ini file.
+
+## Documentation - October 11, 2021
+
+The formal and official documentation for PyHQ9+ is here!
+
+[Read it here](https://github.com/DontEatThemCookies/HQ9/wiki/Documentation)
