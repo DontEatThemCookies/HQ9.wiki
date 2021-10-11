@@ -2,7 +2,7 @@
 
 ## PyHQ9+
 
-PythonHQ9+ is an implementation of Cliff L. Biffle's original HQ9+ specification, with a guaranteed 98% conformity. Written in Python 3, it has been tested in both Windows and Linux (Ubuntu 20.04) and proven compatible with Python 3.6 and higher. This documentation will provide essential information on PythonHQ9's operation and proper usage. 
+PythonHQ9+ is an implementation of Cliff L. Biffle's original HQ9+ specification, with a guaranteed 98% conformity. Written in Python 3, it has been tested in both Windows and Linux (Ubuntu 20.04) and proven compatible with Python 3.6 and higher. This documentation will provide essential information on PythonHQ9's operation and proper usage. Furthermore, the author of this documentation has made it as exhaustive as needed, but the possibility always remains that unforeseen outcomes may occur.
 
 
 ## Basics
@@ -125,9 +125,223 @@ Interpreter ran successfully. Script execution time below:
 Input another filename, or type 'exit()' to exit.
 ```
 
-You can create any .txt file as input and write HQ9+ commands in it, at any order.
+You can create any .txt file as input and enter HQ9+ instructions in it, at any order. Take note however, that the execution is ordered based on HQ9+'s original order of commands, which is H, Q, 9 and +.
+
 As shown by the output above, there is also one more command in the interpreter, and that is the "exit()" command, which is again self explanatory.
 
 ### Compiler
 
-WIP
+The compiler can take either input from the user or input from a file. This is configurable through the use of the "cfg.ini" file. Once again, you may create a "cfg.ini" file with the text shown below, or if you have already written one for the shell, append the text shown below to the end of it:
+
+```
+[compiler]
+inputype = USER
+# the value can either be USER or FILE, otherwise it is invalid.
+```
+
+When a "cfg.ini" file is not present, or if the ini contains an invalid value, the compiler will always default to User Input Mode.
+
+```
+USER INPUT MODE
+```
+When the compiler is configured to use the User Input Mode, the following will be displayed:
+```
+PyHQ9+ Compiler
+Compiles HQ9+ into Python 3 code.
+Input the necessary info to begin compilation.
+NOTE: The output file will be written to the same directory as this compiler.
+
+User Input Mode
+
+Name the file (e.g. myhq9program):
+```
+Enter any name into the prompt. There is no need to include ".py", as that is automatically appended by the compiler.
+
+Afterwards, you will be prompted to enter instructions:
+```
+Input commands [valid: H, Q, 9, +]:
+```
+Simply write instructions as you would on an input file for the interpreter. This documentation will assume a scenario where the user has input the instructions "HQQH++".
+
+After being prompted for instructions, the compiler will now begin its process of translating your HQ9+ instructions into Python code. You will see an output being displayed similar to the text below:
+
+```
+BEGIN COMPILE
+#######################################
+END COMPILE
+The code has compiled successfully.
+File compiled as: example.py
+0:00:00.019995
+```
+
+If there were any errors during compile, it would show up as something similar to the below text:
+```
+BEGIN COMPILE
+#######################################
+An error occurred while attempting compile!
+Specific error: File already exists with the same name - <class 'FileExistsError'>
+```
+
+The output file of the compiler is placed in the same directory as the compiler. Using the example filename and instructions from this documentation's scenario, opening "example.py" would show:
+
+```py
+#!/usr/bin/env python3 
+# Compiled by the PyHQ9+ Compiler (Python 3) - 2021-10-11 18:40:44.393940 
+A = 'HQQH++' 
+acm = 0 # Accumulator 
+ 
+H = A.count('H') # Hello World 
+print(H*'Hello, World! ') 
+ 
+q1 = A.count('Q') # Quine function 
+q2 = q1 * q1 
+print(q2*'Q') 
+ 
+acmc = A.count('+') # Accumulator 
+for _ in range(acmc): 
+    acm = acm + 1 
+    print('Accumulator has been incremented!') 
+ 
+input('Press any key to continue...')
+```
+
+Upon running this code, we would get the output below:
+
+```
+Hello, World! Hello, World! 
+QQQQ
+Accumulator has been incremented!
+Accumulator has been incremented!
+Press any key to continue...
+```
+
+As with the interpreter, you can input as much HQ9+ instructions as desired at any order, however the execution is ordered based on the original order of HQ9+'s instructions (H, Q, 9 and +).
+
+```
+FILE INPUT MODE
+```
+When the compiler is configured to use the File Input Mode, the following will be displayed:
+```
+PyHQ9+ Compiler
+Compiles HQ9+ into Python 3 code.
+Input the necessary info to begin compilation.
+NOTE: The output file will be written to the same directory as this compiler.
+
+File Input Mode
+
+Specify the input filename or file path:
+```
+In a process very similar to the interpreter, the compiler prompts you to enter a valid filename or file path as input. This documentation will assume a scenario where a file named "compilethis.txt" with instructions "HQQ++" is in the same directory as the compiler.
+
+After being prompted for the input filename, you will then be prompted as shown below:
+```
+Specify the output file's name:
+```
+This prompt is asking you what to name the output file after compilation has finished.
+In this scenario we will assume the output file name has been defined as "compilethat". There is no need to add a ".py" extension, as this will be automatically appended by the compiler.
+
+After those prompts, the compiler will begin translating the HQ9+ instructions inside of the input file. You should see something similar to the text below:
+
+```
+BEGIN COMPILE
+#######################################
+END COMPILE
+The code has compiled successfully.
+File compiled as compilethat.py
+0:00:00.020000
+```
+
+The output file of the compiler is placed in the same directory as the compiler. Using the example filename and instructions from this documentation's scenario, opening "compilethat.py" would show:
+
+```py
+#!/usr/bin/env python3 
+# Compiled by the PyHQ9+ Compiler (Python 3) - 2021-10-11 18:46:36.680360 
+A = "HQQ++" 
+acm = 0 # Accumulator 
+ 
+H = A.count('H') # Hello World 
+print(H*'Hello, World! ') 
+ 
+q1 = A.count('Q') # Quine function 
+q2 = q1 * q1 
+print(q2*'Q') 
+ 
+acmc = A.count('+') # Accumulator 
+for _ in range(acmc): 
+    acm = acm + 1 
+    print('Accumulator has been incremented!') 
+ 
+input('Press any key to continue...')
+```
+
+Upon running this code, we would get the output below:
+
+```
+Hello, World! 
+QQQQ
+Accumulator has been incremented!
+Accumulator has been incremented!
+Press any key to continue...
+```
+
+As with the interpreter, you can input as much HQ9+ instructions as desired at any order, however the execution is ordered based on the original order of HQ9+'s instructions (H, Q, 9 and +).
+
+## Dependencies
+
+PythonHQ9+ requires **no** external packages, and all modules it uses are already included in Python's standard library. A full list of each script's modules can be seen below:
+
+```
+Shell:
+re (RegEx, soon to be phased out)
+sleep (from module time)
+configparser
+os.path
+sys
+
+
+Interpreter:
+datetime
+sleep (from module time)
+
+
+Compiler:
+os
+sys
+configparser
+datetime
+inspect
+sleep (from module time)
+```
+
+## Version
+
+Python 3.6 and higher is required for PythonHQ9+ to properly execute.
+
+
+## Miscellaneous
+
+As of v1.1b, the scripts have the following sizes and lines:
+
+Shell: 
+5,295 bytes
+142 lines
+
+Interpreter:
+3,927 bytes
+113 lines
+
+Compiler:
+10,208 bytes
+267 lines
+
+## Epilogue
+
+Hopefully this documentation gave you an understanding on how to use PythonHQ9+ properly and effectively.
+This documentation will always be updated whenever the need arises, typically whenever there are major updates bringing to PythonHQ9+ major changes. If you have any questions or concerns, you are always able to send me an e-mail.
+
+
+This documentation was written by:
+David Costell
+davidcostell44@gmail.com
+
+Version 1 - 10/11/2021
