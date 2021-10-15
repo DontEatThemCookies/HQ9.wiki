@@ -39,3 +39,15 @@ The compiler has been updated with a FILE INPUT MODE. This can be configurable t
 The formal and official documentation for PyHQ9+ is here!
 
 [Read it here](https://github.com/DontEatThemCookies/HQ9/wiki/Documentation)
+
+## State of PythonHQ9+ - October 15, 2021
+
+Do not fear, PythonHQ9+ has **NOT BEEN ABANDONED.**
+
+A few things will be addressed in this announcement.
+
+PythonHQ9++ development has been temporarily deferred. For now, it shall rest.
+
+The compiler's full release may take longer as expected. Just know that PyHQ9+ 1.2 will come with its full 1.0 release.
+
+Stay tuned.
