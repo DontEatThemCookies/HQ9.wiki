@@ -52,7 +52,7 @@ The compiler's full release may take longer as expected. Just know that PyHQ9+ 1
 
 Stay tuned.
 
-## The Future of PythonHQ9+
+## The Future of PythonHQ9+ - October 24, 2021
 
 PythonHQ9+ Version 2.0 will be a major update releasing not later than March 2022. This version will introduce major refactoring, reorganization and rewriting, as well as many squashed bugs, bringing optimization to the PyHQ9+ experience. 
 
