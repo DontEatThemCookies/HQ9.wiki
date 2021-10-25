@@ -1,3 +1,41 @@
+## The Future of PythonHQ9+ - October 24, 2021
+
+PythonHQ9+ Version 2.0 will be a major update releasing not later than March 2022. This version will introduce major refactoring, reorganization and rewriting, as well as many squashed bugs, bringing optimization to the PyHQ9+ experience. 
+
+Furthermore, there will be a deprecation system, in which major versions of PythonHQ9+ (e.g. v1.0, v1.1) and their sub-versions (e.g. v1.1b) that are deprecated will NO LONGER BE:
+
+* Updated with features/functionality
+* Eligible for issue/bug reporting
+* Recommended to be used
+
+Deprecated versions are still updated with critical security and bug fixes until they are DISCONTINUED, in which all forms of development is halted and no longer authorized.
+
+In line with this, the following deprecation timetable is released:
+
+| Version      | Deprecation Date |
+| ----------- | ----------- |
+| v1.0   | January 1, 2022 |
+| v1.1   | April 1, 2022      |
+| v1.2   | September 1, 2022     |
+
+## State of PythonHQ9+ - October 15, 2021
+
+Do not fear, PythonHQ9+ has **NOT BEEN ABANDONED.**
+
+A few things will be addressed in this announcement.
+
+PythonHQ9++ development has been temporarily deferred. For now, it shall rest.
+
+The compiler's full release may take longer as expected. Just know that PyHQ9+ 1.2 will come with its full 1.0 release.
+
+Stay tuned.
+
+***
+
+
+<details>
+<summary>Archived announcements</summary>
+
 ## Announcement on PyHQ9+ - September 27, 2021
 
 Development has been moving RAPIDLY. Version 1.1 will soon be released, and I plan to phase out the usage of the RegEx module quite soon. Hopefully I get more ideas to optimize my code. 'Til then, stay tuned!
@@ -40,34 +78,4 @@ The formal and official documentation for PyHQ9+ is here!
 
 [Read it here](https://github.com/DontEatThemCookies/HQ9/wiki/Documentation)
 
-## State of PythonHQ9+ - October 15, 2021
-
-Do not fear, PythonHQ9+ has **NOT BEEN ABANDONED.**
-
-A few things will be addressed in this announcement.
-
-PythonHQ9++ development has been temporarily deferred. For now, it shall rest.
-
-The compiler's full release may take longer as expected. Just know that PyHQ9+ 1.2 will come with its full 1.0 release.
-
-Stay tuned.
-
-## The Future of PythonHQ9+ - October 24, 2021
-
-PythonHQ9+ Version 2.0 will be a major update releasing not later than March 2022. This version will introduce major refactoring, reorganization and rewriting, as well as many squashed bugs, bringing optimization to the PyHQ9+ experience. 
-
-Furthermore, there will be a deprecation system, in which major versions of PythonHQ9+ (e.g. v1.0, v1.1) and their sub-versions (e.g. v1.1b) that are deprecated will NO LONGER BE:
-
-* Updated with features/functionality
-* Eligible for issue/bug reporting
-* Recommended to be used
-
-Deprecated versions are still updated with critical security and bug fixes until they are DISCONTINUED, in which all forms of development is halted and no longer authorized.
-
-In line with this, the following deprecation timetable is released:
-
-| Version      | Deprecation Date |
-| ----------- | ----------- |
-| v1.0   | January 1, 2022 |
-| v1.1   | April 1, 2022      |
-| v1.2   | September 1, 2022     |
+</details>
