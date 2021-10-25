@@ -8,7 +8,7 @@ Furthermore, there will be a deprecation system, in which major versions of Pyth
 * Eligible for issue/bug reporting
 * Recommended to be used
 
-Deprecated versions are still updated with critical security and bug fixes until they are DISCONTINUED, in which all forms of development is halted and no longer authorized.
+Deprecated versions are still updated with critical security and bug fixes until they are DISCONTINUED, in which all forms of development are halted and no longer authorized.
 
 In line with this, the following deprecation timetable is released:
 
