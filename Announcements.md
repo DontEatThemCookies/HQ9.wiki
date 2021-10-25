@@ -18,6 +18,8 @@ In line with this, the following deprecation timetable is released:
 | v1.1   | April 1, 2022      |
 | v1.2   | September 1, 2022     |
 
+**Update Amendment 1 - October 25, 2021** - Don't confuse deprecation with discontinuation.
+
 ## State of PythonHQ9+ - October 15, 2021
 
 Do not fear, PythonHQ9+ has **NOT BEEN ABANDONED.**
