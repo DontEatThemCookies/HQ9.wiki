@@ -1,3 +1,8 @@
+## Status Update - November 2, 2021
+
+PythonHQ9+ is still in development, just in a slower pace.
+Stay tuned.
+
 ## The Future of PythonHQ9+ - October 24, 2021
 
 PythonHQ9+ Version 2.0 will be a major update releasing not later than March 2022. This version will introduce major refactoring, reorganization and rewriting, as well as many squashed bugs, bringing optimization to the PyHQ9+ experience. 
