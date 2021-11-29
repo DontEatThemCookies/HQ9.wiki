@@ -1,5 +1,7 @@
 # David Costell's HQ9 Implementations - Documentation
 
+### UPDATE: This documentation will only be valid for v1.x versions. New documentation will be written for v2.
+
 ## PyHQ9+
 
 PythonHQ9+ is an implementation of Cliff L. Biffle's original HQ9+ specification, with a guaranteed 98% conformity. Written in Python 3, it has been tested in both Windows and Linux (Ubuntu 20.04) and proven compatible with Python 3.6 and higher. This documentation will provide essential information on PythonHQ9's operation and proper usage. Furthermore, the author of this documentation has made it as exhaustive as needed, but the possibility always remains that unforeseen outcomes may occur.
