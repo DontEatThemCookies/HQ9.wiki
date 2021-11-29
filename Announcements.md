@@ -1,3 +1,12 @@
+## PythonHQ9+ v2 Details - November 29, 2021
+
+PythonHQ9+ version 2 is officially slated for a December-January release. Version 2 will CONSOLIDATE the Shell (REPL), Interpreter and Compiler into one program, the PyHQ9+ Engine. There will be two modes of operation:
+
+* REPL Mode - Much similar to Python's own REPL, it allows for an easy environment to immediately execute HQ9+ code.
+* Interpreter Mode - Takes file as input, and transcompiles HQ9+ source to a functional Python program.
+
+Stay tuned for the PyHQ9+ Engine!
+
 ## Status Update - November 2, 2021
 
 PythonHQ9+ is still in development, just in a slower pace.
