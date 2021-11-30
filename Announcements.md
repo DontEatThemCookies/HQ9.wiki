@@ -1,3 +1,15 @@
+## PythonHQ9+ v2 Phoenix Engine - November 30, 2021
+
+The first Beta version of the Phoenix HQ9+ Engine [**has been released.**](https://github.com/DontEatThemCookies/HQ9/tree/main/Phoenix)
+
+The official codename for the HQ9+ Engine is Phoenix. It features the following: 
+
+* REPL (Read-Evaluate-Print-Loop) - Directly takes user input
+* Interpreter - Directly interprets and executes instructions
+* Transcompiler - Interprets an HQ9+ source file and transcompiles it to valid Python 3.
+
+The current beta is still a proof-of-concept, but later production-ready versions will become available. As always, stay tuned for PythonHQ9+ version 2!
+
 ## PythonHQ9+ v2 Details - November 29, 2021
 
 PythonHQ9+ version 2 is officially slated for a December-January release. Version 2 will CONSOLIDATE the Shell (REPL), Interpreter and Compiler into one program, the PyHQ9+ Engine. There will be two modes of operation:
@@ -6,11 +18,6 @@ PythonHQ9+ version 2 is officially slated for a December-January release. Versio
 * Interpreter Mode - Takes file as input, and transcompiles HQ9+ source to a functional Python program.
 
 Stay tuned for the PyHQ9+ Engine!
-
-## Status Update - November 2, 2021
-
-PythonHQ9+ is still in development, just in a slower pace.
-Stay tuned.
 
 ## The Future of PythonHQ9+ - October 24, 2021
 
@@ -22,7 +29,7 @@ Furthermore, there will be a deprecation system, in which major versions of Pyth
 * Eligible for issue/bug reporting
 * Recommended to be used
 
-Deprecated versions are still updated with critical security and bug fixes until they are DISCONTINUED, in which all forms of development are halted and no longer authorized.
+Deprecated versions are still updated with critical security and bug fixes until they are DISCONTINUED, in which all forms of development are halted, and there will be no active maintainment whatsoever.
 
 In line with this, the following deprecation timetable is released:
 
