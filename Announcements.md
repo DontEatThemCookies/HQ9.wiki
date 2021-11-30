@@ -34,6 +34,11 @@ In line with this, the following deprecation timetable is released:
 
 **Update Amendment 1 - October 25, 2021** - Don't confuse deprecation with discontinuation.
 
+***
+
+<details>
+<summary>Archived announcements</summary>
+
 ## State of PythonHQ9+ - October 15, 2021
 
 Do not fear, PythonHQ9+ has **NOT BEEN ABANDONED.**
@@ -45,12 +50,6 @@ PythonHQ9++ development has been temporarily deferred. For now, it shall rest.
 The compiler's full release may take longer as expected. Just know that PyHQ9+ 1.2 will come with its full 1.0 release.
 
 Stay tuned.
-
-***
-
-
-<details>
-<summary>Archived announcements</summary>
 
 ## Announcement on PyHQ9+ - September 27, 2021
 
