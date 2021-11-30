@@ -1,6 +1,7 @@
 # David Costell's HQ9 Implementations - Documentation
 
-### UPDATE: This documentation will only be valid for v1.x versions. New documentation will be written for v2.
+As of the moment, only PythonHQ9+ documentation is available. This may change when different implementations are released in the future.
+This documentation will only be valid for v1.x versions. New documentation will be written for v2.
 
 ## PyHQ9+
 
