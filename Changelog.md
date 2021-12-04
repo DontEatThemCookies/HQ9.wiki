@@ -3,6 +3,14 @@
 This changelog records versions, their initial release, and major feature changes.
 
 ## PythonHQ9+
+* Version 2.0 - Initial release TBA
+  * Beta 1 of the Phoenix Engine (November 30, 2021)
+    * Initial release
+  * Beta 2 of the Phoenix Engine (December 4, 2021)
+    * Changed the command line syntax
+
+
+***
 
 * Version 1.0 - Initial release September 25, 2021
   * - Version 1.0a - Initial release September 25, 2021
