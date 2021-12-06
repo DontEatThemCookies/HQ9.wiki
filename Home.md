@@ -20,13 +20,13 @@ http://cliffle.com/esoterica/hq9plus/
 
 As mentioned, it quickly gained implementations from people in the Esolang scene. A good example of showing just how many there are, [is right here.](https://rosettacode.org/mw/index.php?title=Execute_HQ9%2B&redirect=no) I'm certainly not the first one to make an implementation, and also not the first one to [put it in Github.](https://github.com/LucasLarson/HQ9) This is mainly a little project for me to work on the side, and personally I find it's an effective time-killer. Right now my only functional implementation is written in Python 3, but an implementation in Go is underway.
 
-### PythonHQ9+
+### PythonHQ9+ (Python)
 
 This is my first functional HQ9+ implementation. Designed with a "gets the job done" philosophy. No dependencies (so you're free from having to run pip install) and only a handful of imports. It's compliant with Biffle's HQ9+ specification, and there's two versions; a shell to execute user input, and an interpreter to execute file input. Python 3.x is needed for it to run, but I don't recommend going below Python 3.6. [PythonHQ9+](https://github.com/DontEatThemCookies/HQ9/tree/main/PythonHQ9%2B) | [PythonHQ9+ Readme](https://github.com/DontEatThemCookies/HQ9/blob/main/PythonHQ9%2B/pyhq9-readme.md)
 
-### To-be-named implementation in Go
+### Cheetah (Go)
 
-There is a planned second implementation of HQ9+ to be written in Go, a language known for its speed. More information will be released once ready.
+There is a planned second implementation of HQ9+ to be written in Go, a language known for its speed. Furthermore, it has been given the codename Cheetah.
 
 ## Changelog
 [View the changelog here](https://github.com/DontEatThemCookies/HQ9/wiki/HQ9--Implementations-Changelog)
