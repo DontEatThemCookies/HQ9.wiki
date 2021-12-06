@@ -1,5 +1,4 @@
-# David Costell's PythonHQ9+ v2 Documentation (Phoenix Engine)
-As of the moment, only PythonHQ9+ documentation is available. This may change when different implementations are released in the future.
+# David Costell's HQ9 Implementations - Documentation (PythonHQ9+ v2)
 
 The following documentation will focus on PythonHQ9+ version 2, particularly the Phoenix HQ9+ Engine. 
 
