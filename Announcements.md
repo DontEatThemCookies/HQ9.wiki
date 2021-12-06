@@ -1,3 +1,7 @@
+## Implementation in Go underway - December 6, 2021
+
+A yet to be named implementation in Go is now being worked on. Separate documentation will be written for it. Golang is another suitable language for my HQ9+ implementations project, because of its remarkable speed. More information to follow in the coming days.
+
 ## PythonHQ9+ v2 Phoenix Engine - November 30, 2021
 
 The first Beta version of the Phoenix HQ9+ Engine [**has been released.**](https://github.com/DontEatThemCookies/HQ9/tree/main/Phoenix)
