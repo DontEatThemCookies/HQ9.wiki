@@ -39,5 +39,7 @@ This changelog records versions, their initial release, and major feature change
     * Beta 3: Added excepts to catch OSError when someone tries to input a filename with special chars
     * Release Candidate 1: Added file input mode (configurable through cfg.ini)
 
-
+## Cheetah
+* Beta 1 - released 12/6/2021
+  * Initial release
 
