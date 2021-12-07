@@ -44,5 +44,5 @@ This changelog records versions, their initial release, and major feature change
   * Initial release
 * Beta 2 - released 12/7/2021
   * Added input validator
-  * Made the quine function more compliant
+  * Minor changes
 
