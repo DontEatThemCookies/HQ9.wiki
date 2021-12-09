@@ -8,6 +8,11 @@ This changelog records versions, their initial release, and major feature change
     * Initial release
   * Beta 2 of the Phoenix Engine (December 4, 2021)
     * Changed the command line syntax
+  * Version 1 of the Phoenix Engine (December 9, 2021)
+    * Timed the interpreter and transcompiler
+    * Selective instruction writing (e.g. if there is only one instruction, the transcompiler will only write that one instruction)
+    * Output filename specified must now end with ".py"
+    * Other changes
 
 
 ***
