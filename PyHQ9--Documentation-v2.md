@@ -50,9 +50,11 @@ Coming Soon
 
 ## Dependencies
 
-There are no external dependencies required whatsoever. Only a single module is imported by the Phoenix Engine.
+There are no external dependencies required whatsoever. Only a handful of modules are used:
 ```
 sys
+datetime
+time
 ```
 
 ## Epilogue
