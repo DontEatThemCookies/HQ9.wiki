@@ -13,8 +13,11 @@ This changelog records versions, their initial release, and major feature change
     * Selective instruction writing (e.g. if there is only one instruction, the transcompiler will only write that one instruction)
     * Output filename specified must now end with ".py"
     * Other changes
-
-
+  * Version 1.1 of the Phoenix Engine (January 1, 2022)
+    * Fixed case sensitivity issues
+    * Removed input() calls at the end of program execution (interpreter/transcompiler)
+    * Transcompiler now uses writelines() instead of write() for each individual line
+    * This will be the finalized version that will ship with the GitHub release of PyHQ9+ 2.0
 ***
 
 * Version 1.0 - Initial release September 25, 2021
