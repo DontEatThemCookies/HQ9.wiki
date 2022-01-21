@@ -1,6 +1,6 @@
 # David Costell's HQ9 Implementations - Documentation (PythonHQ9+ v2)
 
-The following documentation will focus on PythonHQ9+ version 2, particularly the Phoenix HQ9+ Engine. 
+The following documentation will focus on PythonHQ9+ version 2, which is the Phoenix HQ9+ Engine. 
 
 ## Introduction
 PythonHQ9+ is an implementation of Cliff L. Biffle's original HQ9+ specification. This documentation details version 2 of the implementation, providing information on the intended usage of the new version. Furthermore, there was a need for separate documentation because PythonHQ9+ v2 varies greatly from its predecessors.
