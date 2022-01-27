@@ -17,7 +17,11 @@ This changelog records versions, their initial release, and major feature change
     * Fixed case sensitivity issues
     * Removed input() calls at the end of program execution (interpreter/transcompiler)
     * Transcompiler now uses writelines() instead of write() for each individual line
-    * This will be the finalized version that will ship with the GitHub release of PyHQ9+ 2.0
+    * ~~This will be the finalized version that will ship with the GitHub release of PyHQ9+ 2.0~~
+  * Version 1.2 of the Phoenix Engine (January 27, 2022)
+    * Code cleanup/optimization (e.g. changed inefficient methods)
+    * REPL command such as "exit" and "version" no longer require parentheses "()"
+    * GitHub release of PyHQ9+ 2.0 will contain this Engine version (sorry, v1.1!)
 ***
 
 * Version 1.0 - Initial release September 25, 2021
